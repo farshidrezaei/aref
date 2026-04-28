@@ -15,7 +15,8 @@ class ProfileController extends Controller
     public function stats()
     {
         return [
-            "posts_count"=> 10
+            "posts_count"=> 10,
+            "comments_count"=> 10,
         ];
     }
 }
