@@ -11,4 +11,11 @@ class ProfileController extends Controller
             "age" => 25,
         ];
     }
+
+    public function stats()
+    {
+        return [
+            "posts_count"=> 10
+        ];
+    }
 }

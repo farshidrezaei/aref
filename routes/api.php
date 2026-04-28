@@ -11,6 +11,8 @@ Route::apiResource('posts', PostController::class);
 
 Route::get('profile', [ProfileController::class, 'get']);
 
+Route::get('stats', [ProfileController::class, 'stats']);
+
 Route::get('test', function () {
     return 'test';
 });
